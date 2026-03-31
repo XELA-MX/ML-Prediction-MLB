@@ -1,0 +1,90 @@
+{
+  "accuracy": 0.5815068493150685,
+  "precision": 0.6039544637507489,
+  "recall": 0.6424474187380497,
+  "f1": 0.6226065472513898,
+  "roc_auc": 0.6061376531511959,
+  "brier_score": 0.239056958499444,
+  "log_loss": 0.6708353963563201,
+  "train_samples": 11680,
+  "test_samples": 2920,
+  "features_used": [
+    "season_win_pct_diff",
+    "bullpen_quality_diff",
+    "home_season_win_pct",
+    "away_season_win_pct",
+    "win_pct_diff",
+    "home_bullpen_quality",
+    "home_away_advantage",
+    "pythag_diff",
+    "away_win_pct",
+    "away_pythag",
+    "volatility_diff",
+    "home_pythag",
+    "away_bullpen_quality",
+    "home_win_pct",
+    "composite_score_diff",
+    "home_runs_allowed_per_game",
+    "away_runs_allowed_per_game",
+    "home_home_boost",
+    "away_away_boost",
+    "home_home_pct",
+    "away_runs_std",
+    "travel_distance",
+    "home_runs_std",
+    "away_runs_per_game",
+    "home_runs_per_game"
+  ],
+  "trained_date": "2026-03-28T14:27:50.522163",
+  "calibrated": true,
+  "backtesting": {
+    "periods": [
+      {
+        "fold": 1,
+        "bets": 1721,
+        "wins": 1044,
+        "win_rate": 0.6066240557815223,
+        "profit": 139842.42,
+        "ending_bankroll": 140842.42
+      },
+      {
+        "fold": 2,
+        "bets": 1619,
+        "wins": 1027,
+        "win_rate": 0.634342186534898,
+        "profit": 81430628.43,
+        "ending_bankroll": 81571470.85
+      },
+      {
+        "fold": 3,
+        "bets": 1407,
+        "wins": 866,
+        "win_rate": 0.6154939587775409,
+        "profit": 7407379573.47,
+        "ending_bankroll": 7488951044.32
+      },
+      {
+        "fold": 4,
+        "bets": 1378,
+        "wins": 853,
+        "win_rate": 0.6190130624092888,
+        "profit": 745806534570.87,
+        "ending_bankroll": 753295485615.18
+      },
+      {
+        "fold": 5,
+        "bets": 1354,
+        "wins": 834,
+        "win_rate": 0.6159527326440177,
+        "profit": 58973825012076.95,
+        "ending_bankroll": 59727120497692.16
+      }
+    ],
+    "total_bets": 7479,
+    "winning_bets": 4624,
+    "total_profit": 59727120496692.16,
+    "total_roi": 5972712049669.22,
+    "final_bankroll": 59727120497692.16,
+    "win_rate": 0.6182644738601417
+  }
+}
